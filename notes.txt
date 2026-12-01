@@ -1,0 +1,39 @@
+Hello Revora!
+head file --stores the current branch name "main"
+staging area--Track files that are ready to commit
+JSON.parse(stagingData)--convert json text to object so 
+that javascript can work with it
+staging.files.push(filename);--add files
+JSON.stringify()--JavaScript Object → JSON String
+
+fs
+
+File System module.
+
+Used for:
+
+fs.existsSync()
+fs.mkdirSync()
+fs.readFileSync()
+fs.writeFileSync()
+crypto
+
+Used for:
+
+Generating unique commit IDs
+JSON.parse()
+JSON → JavaScript Object
+JSON.stringify()
+JavaScript Object → JSON
+process.argv
+
+Reads command-line arguments.
+
+Example:
+
+node src/index.js add notes.txt
+
+Produces:
+
+process.argv[2] // add
+process.argv[3] // notes.txt

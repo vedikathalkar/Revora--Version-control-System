@@ -1,0 +1,4 @@
+node_modules/
+.revora/
+.env
+desktop.ini
